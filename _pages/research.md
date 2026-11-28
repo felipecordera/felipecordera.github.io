@@ -7,43 +7,51 @@ redirect_from:
   - /publications/
 ---
 
-I develop optimization models and solution methods that preserve the features that matter for decision quality while remaining tractable at realistic scale. My work draws on integer and stochastic optimization, decomposition methods, and simulation.
+My research addresses coordination challenges and incomplete information in large-scale operational systems. Methodologically, my work draws on integer and stochastic optimization, decomposition methods, inverse optimization, heuristics, and simulation.
 
 ## Publications
 
 - "Optimizing Advanced Air Mobility Operations in a Corridor Network"<br>
 **Felipe Cordera**, Alexandre Jacquillat, and Spencer McDonald.
 *INFORMS Optimization Society Conference Refereed Proceedings, 2026 & Major revision at INFORMS Journal on Optimization.*
-  > We jointly optimize vehicle dispatch and trajectories through capacity-constrained air corridors. A time–space–lane formulation and column-generation algorithm support large-scale operations and quantify the benefits of dynamically reconfiguring corridor directionality.
+  > We jointly optimize vehicle dispatch, flight trajectories, and dynamic corridor directionality to improve passenger service and airspace utilization. A time–space–lane formulation and column-generation algorithm enable optimization at realistic scales. Our results show that dynamic corridor directionality becomes particularly valuable as the system approaches saturation.
 
 - "Cost-Benefit Analysis of Transmission Network Reliability Standards: An Inverse Optimal Power Flow Approach"<br>
 F. Sepúlveda, D. Alvarado, **F. Cordera**, E. Esperguel, G. Strbac, and R. Moreno.
 *IEEE Access*, 2026.
-  > We infer component failure and repair parameters from system-level reliability metrics and integrate them into transmission planning. The framework scales to the Chilean transmission system and informed the development of Chile’s national transmission reliability standard.
+  > We develop an inverse optimization framework to infer component failure and repair rates from system-level reliability metrics and incorporate them into transmission planning. Applied to the Chilean transmission system, this research informed the national transmission reliability standard, including an interruption-duration target incorporated into regulation.
 
 - "Unit Commitment Problem with Energy Storage Under Correlated Renewables Uncertainty"<br>
 **F. Cordera**, R. Moreno, and F. Ordóñez.
 *Operations Research*, 71(6), 1960–1977, 2023.<br>
 **2024 ENRE Student Best Paper Award.**
-  > We develop a multistage stochastic unit commitment model with energy storage and a decomposition method that captures temporal correlations in renewable generation. The approach evaluates the value of adaptive operational decisions under uncertainty in the Chilean power system.
+  > We develop a multistage stochastic unit commitment model with energy storage that captures spatial and temporal correlations in renewable generation, along with a decomposition algorithm to solve it. Our results show that richer uncertainty representations become particularly valuable as renewable penetration increases and operational flexibility decreases.
 
 - "Pareto Optimality and Compromise for Environmental Water Management" <br>
 S. E. Null, M. A. Olivares, **F. Cordera**, and J. R. Lund.<br>
 *Water Resources Research*, 57(10), e2020WR028296, 2021.
 
-## Working Papers
+## Working Papers and Submissions
 
-- "Order Picking in Large-scale Robotic Mobile Fulfillment Systems"<br>
+- "Order Picking at Scale in Robotic Mobile Fulfillment Systems"<br>
 Cynthia Barnhart, Michael Caldara, **Felipe Cordera**, Opu Islam, Alexandre Jacquillat, and Alexandria Schmid.
-  > We study the assignment of customer orders and inventory pods to picking stations. We show theoretically that larger systems create richer opportunities to coordinate orders and inventory, increasing picking synergies. To realize these benefits at scale, we develop valid inequalities and variable-fixing heuristics that substantially reduce problem dimensionality. Simulation evaluates the downstream robot movements induced by the assignments.
+Submitted to *Production and Operations Management*.
+  > We show theoretically that, under suitable supply and demand conditions, opportunities for pick consolidation grow with system scale. We develop scalable optimization methods to exploit these opportunities through joint order and inventory pod assignments. Integrated into an internal Amazon Robotics simulator, our approach improves workstation utilization by approximately four percentage points over the baseline under realistic operating conditions.
 
 - "Airport Gate Assignment with Connecting-Passenger Impacts"<br>
 Rohan Bosworth, **Felipe Cordera**, and Alexandre Jacquillat.
-  > We develop tractable representations of connecting-passenger impacts in gate assignment. This work exploits the structure of connection flows to approximate costs associated with walking distances and tight connection times, enabling optimization at realistic airport scales.
+Working paper.
+  > We study how coordinating gate assignments across arriving and departing flights can improve connecting-passenger convenience. We develop compact reformulations and explore hierarchical optimization approaches to account for passenger connections at realistic airport scales. This research uses operational data from Singapore Changi Airport.
 
-## Selected Presentations
+## Research Talks
 
-- **2026:** Order Picking in Large-scale Robotic Mobile Fulfillment Systems. MIT Center for Transportation and Logistics Research Seminar. Invited talk.
-- **2026:** Optimizing Advanced Air Mobility Operations in a Corridor Network. INFORMS Transportation Science and Logistics Society Conference, MIT.
-- **2026:** Optimizing Advanced Air Mobility Operations in a Corridor Network. INFORMS Optimization Society Conference, Atlanta.
-- **2025:** Order Picking in Large-scale Robotic Mobile Fulfillment Systems. INFORMS Annual Meeting, Atlanta.
+Order Picking in Large-scale Robotic Mobile Fulfillment Systems
+- MIT Center for Transportation and Logistics Research Seminar, Cambridge, MA, 2026. Invited talk.
+- INFORMS Annual Meeting, Atlanta, GA, 2025.
+
+Optimizing Advanced Air Mobility Operations in a Corridor Network
+- INFORMS Transportation Science and Logistics Society Conference, Cambridge, MA, 2026.
+- INFORMS Optimization Society Conference, Atlanta, GA, 2026.
+
+Short-Term Operation Scheduling of Renewable Power Systems under Multistage Uncertainty
+- LXXXIX Annual Meeting of the Chilean Mathematical Society (SOMACHI), Rancagua, Chile, 2021.
