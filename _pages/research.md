@@ -45,13 +45,14 @@ Working paper.
 
 ## Research Talks
 
-Order Picking in Large-scale Robotic Mobile Fulfillment Systems
+**Order Picking in Large-scale Robotic Mobile Fulfillment Systems**
+- POMS Annual Conference, Orlando, FL, 2027. Invited talk (*forthcoming*).
 - MIT Center for Transportation and Logistics Research Seminar, Cambridge, MA, 2026. Invited talk.
 - INFORMS Annual Meeting, Atlanta, GA, 2025.
 
-Optimizing Advanced Air Mobility Operations in a Corridor Network
+**Optimizing Advanced Air Mobility Operations in a Corridor Network**
 - INFORMS Transportation Science and Logistics Society Conference, Cambridge, MA, 2026.
 - INFORMS Optimization Society Conference, Atlanta, GA, 2026.
 
-Short-Term Operation Scheduling of Renewable Power Systems under Multistage Uncertainty
+**Short-Term Operation Scheduling of Renewable Power Systems under Multistage Uncertainty**
 - LXXXIX Annual Meeting of the Chilean Mathematical Society (SOMACHI), Rancagua, Chile, 2021.
