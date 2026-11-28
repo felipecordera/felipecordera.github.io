@@ -10,23 +10,23 @@ redirect_from:
 
 <p class="intro-label">Operations Research · MIT</p>
 
-I am a PhD candidate at MIT’s Operations Research Center, advised by Alexandre Jacquillat and Cynthia Barnhart. I develop optimization models and algorithms for large-scale operational systems, balancing model fidelity and computational scalability.
+I am a PhD candidate at MIT’s Operations Research Center, advised by Alexandre Jacquillat and Cynthia Barnhart. I expect to complete my PhD in May 2027.
 
-My research focuses on how to represent complex system interactions and make decisions when important information is uncertain or unavailable. I develop solution methods that preserve the features that matter for decision quality while keeping optimization tractable at realistic scale. My work spans robotic fulfillment, advanced air mobility, airport operations, and energy systems.
+My research develops optimization models and solution methods for large-scale operational systems facing coordination challenges and incomplete information. My work spans applications in logistics, transportation, and energy systems, with an emphasis on identifying the features that matter for decision quality and developing methods that remain tractable at realistic scales.
 
 <p class="profile-actions"><a class="btn btn--primary" href="{{ '/research/' | relative_url }}">Explore my research</a> <a class="btn" href="{{ '/files/Felipe_Cordera_CV.pdf' | relative_url }}">Download CV</a></p>
 
 ## Research directions
 
-**Representing complex operational interactions.** I study how optimization models can capture the downstream consequences of operational decisions without representing every detail of the system. I am interested in when these effects should be modeled jointly, approximated, or handled through separate decision layers.
+**Coordinating operational decisions at scale.** I study how better coordination of operational decisions can improve system performance and develop scalable optimization approaches to realize these benefits. My work includes robotic fulfillment, advanced air mobility, and airport gate assignment.
 
-**Decision-making with incomplete information.** My work examines how uncertainty and unavailable information affect operational and planning decisions. A central question is what information matters for decision quality, and how it can be represented or inferred within a tractable optimization framework.
+**Decision-making under uncertainty and incomplete information.** I investigate how richer representations of uncertainty and the inference of unknown system characteristics can improve operational and planning decisions. My work in this area focuses on power-system operations and transmission planning.
 
-**Learning from decisions.** Looking ahead, I am interested in how observed decisions can reveal the underlying objectives of the agents making them, and how this information can inform system-level optimization. A central question is how much needs to be learned about these objectives to support effective decisions.
+**Learning from decisions.** My future research brings coordination and information challenges together by investigating how agents’ observed decisions can reveal their objectives and how this information can improve system-level optimization. A central question is how much needs to be learned from decisions to support effective system-level optimization.
 
 ## Background
 
-Before MIT, I studied civil engineering with a concentration in environmental and water resources at Universidad de Chile, where I worked on stochastic optimization in power systems and water resources under the guidance of Marcelo Olivares, Fernando Ordóñez, and Rodrigo Moreno.
+Before MIT, I studied civil engineering with a concentration in water resources and environment at Universidad de Chile, where I worked on stochastic optimization in power systems and water resources under the guidance of Marcelo Olivares, Fernando Ordóñez, and Rodrigo Moreno.
 
 During my PhD at MIT, I spent summer 2025 as a Research Scientist II Intern at Amazon Robotics. I expect to complete my PhD in May 2027.
 
