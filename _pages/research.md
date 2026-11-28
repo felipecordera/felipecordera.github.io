@@ -1,7 +1,7 @@
 ---
 title: "Research"
 permalink: /research/
-excerpt: "Large-scale optimization for robotic fulfillment, mobility, and energy systems."
+excerpt: "Optimization methods for large-scale operational systems facing coordination challenges and incomplete information."
 author_profile: true
 redirect_from:
   - /publications/
